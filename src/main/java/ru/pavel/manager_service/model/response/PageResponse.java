@@ -1,4 +1,4 @@
-package ru.pavel.admin_service.model.response;
+package ru.pavel.manager_service.model.response;
 
 import java.util.List;
 

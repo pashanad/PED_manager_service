@@ -1,1 +1,29 @@
-spring.application.name=PED_Project
+db-schema: manager_service
+
+spring:
+  application:
+    name: PED-manager-service
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+  datasource:
+    username: pashanad
+    password: pashanad
+    url: jdbc:postgresql://localhost:5555/pashanad?currentSchema=${db-schema}
+    driver-class-name: org.postgresql.Driver
+
+  liquibase:
+    change-log: classpath:/db/changelog/db.changelog-master.xml
+    default-schema: ${db-schema}
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8081/realms/pashanad
+
+server:
+  port: 8080

@@ -1,4 +1,4 @@
-package ru.pavel.admin_service.constants;
+package ru.pavel.manager_service.constants;
 
 public class ApiConstants {
 

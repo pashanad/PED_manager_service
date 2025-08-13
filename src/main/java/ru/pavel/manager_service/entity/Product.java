@@ -1,4 +1,4 @@
-package ru.pavel.admin_service.entity;
+package ru.pavel.manager_service.entity;
 
 import com.vladmihalcea.hibernate.type.json.JsonType;
 import jakarta.persistence.Column;
@@ -31,8 +31,11 @@ public class Product {
     @GeneratedValue(strategy = GenerationType.UUID)
     private UUID id;
 
-    @NotBlank(message = "Не может быть пустым")
     @Column(nullable = false)
+    private UUID userId;
+
+    @NotBlank(message = "Не может быть пустым")
+    @Column(nullable = false, unique = true)
     private String name;
 
     private String description;

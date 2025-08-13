@@ -1,4 +1,4 @@
-package ru.pavel.admin_service.model.request;
+package ru.pavel.manager_service.model.request;
 
 import jakarta.validation.constraints.NotBlank;
 

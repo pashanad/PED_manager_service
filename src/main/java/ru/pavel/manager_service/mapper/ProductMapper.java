@@ -1,11 +1,11 @@
-package ru.pavel.admin_service.mapper;
+package ru.pavel.manager_service.mapper;
 
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 import org.springframework.data.domain.Page;
-import ru.pavel.admin_service.entity.Product;
-import ru.pavel.admin_service.model.response.CreateProductResponse;
-import ru.pavel.admin_service.model.response.PageResponse;
+import ru.pavel.manager_service.entity.Product;
+import ru.pavel.manager_service.model.response.CreateProductResponse;
+import ru.pavel.manager_service.model.response.PageResponse;
 
 @Mapper(componentModel = "spring")
 public interface ProductMapper {
